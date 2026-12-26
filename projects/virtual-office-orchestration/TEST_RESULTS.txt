@@ -1,0 +1,13 @@
+test_changed_artifact_requires_new_review (test_office_orchestrator.OfficeTests.test_changed_artifact_requires_new_review) ... ok
+test_cli_demo_and_restart (test_office_orchestrator.OfficeTests.test_cli_demo_and_restart) ... ok
+test_denial_and_mismatched_decision (test_office_orchestrator.OfficeTests.test_denial_and_mismatched_decision) ... ok
+test_dependency_and_pending_gate (test_office_orchestrator.OfficeTests.test_dependency_and_pending_gate) ... ok
+test_failed_review_stops_after_bounded_rework (test_office_orchestrator.OfficeTests.test_failed_review_stops_after_bounded_rework) ... ok
+test_missing_input (test_office_orchestrator.OfficeTests.test_missing_input) ... ok
+test_plan_and_duplicate (test_office_orchestrator.OfficeTests.test_plan_and_duplicate) ... ok
+test_rework_review_and_persistence (test_office_orchestrator.OfficeTests.test_rework_review_and_persistence) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.744s
+
+OK

@@ -1,0 +1,359 @@
+{
+  "run_id": "119867cf7cf746cab678d306d1c8ec1e",
+  "request_id": "FICTIONAL-M11-002",
+  "fingerprint": "5eced5c6468a0c83",
+  "request": {
+    "request_id": "FICTIONAL-M11-002",
+    "fictional": true,
+    "title": "Example service page brief",
+    "objective": "Draft a fictional local service page brief for Founder review.",
+    "division": "web-software",
+    "deliverable_sections": [
+      {
+        "title": "Introduction",
+        "content": "Introduce the fictional service."
+      },
+      {
+        "title": "Services",
+        "content": "Describe the example service categories."
+      },
+      {
+        "title": "Founder review",
+        "content": "Request review of the local brief."
+      }
+    ],
+    "acceptance_criteria": [
+      "Include the project objective",
+      "List the proposed page sections",
+      "Identify the Founder review step"
+    ]
+  },
+  "review_mode": "repairable",
+  "state": "READY_FOR_OWNER_REVIEW",
+  "created": "2026-12-25T17:29:48+00:00",
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Prepare plan",
+      "role": "central-ai-ceo",
+      "depends_on": [],
+      "state": "DONE"
+    },
+    {
+      "id": "T2",
+      "title": "Coordinate assignments",
+      "role": "web-software-lead",
+      "depends_on": [
+        "T1"
+      ],
+      "state": "DONE"
+    },
+    {
+      "id": "T3",
+      "title": "Draft local deliverable",
+      "role": "web-frontend-fullstack-engineer",
+      "depends_on": [
+        "T2"
+      ],
+      "state": "DONE"
+    },
+    {
+      "id": "T4",
+      "title": "Functional review",
+      "role": "web-qa-engineer",
+      "depends_on": [
+        "T3"
+      ],
+      "state": "DONE"
+    },
+    {
+      "id": "T5",
+      "title": "Prepare Founder handoff",
+      "role": "central-ai-ceo",
+      "depends_on": [
+        "T4"
+      ],
+      "state": "DONE"
+    }
+  ],
+  "gates": {
+    "SCOPE": {
+      "id": "SCOPE",
+      "action": "Run the local fictional plan",
+      "artifact": "plan-d7342e280a1f8d17",
+      "destination": "local pilot",
+      "cost": "Local simulation, no paid service",
+      "conditions": "Founder decision required",
+      "decision": "APPROVED",
+      "approver": "Founder",
+      "note": "Fictional demo decision only",
+      "recorded": "2026-12-25T17:29:48+00:00"
+    },
+    "HANDOFF": {
+      "id": "HANDOFF",
+      "action": "Simulate final handoff for Founder review",
+      "artifact": "136494f4fe9d6847",
+      "destination": "local Founder handoff",
+      "cost": "Local simulation, no paid service",
+      "conditions": "Founder decision required",
+      "decision": "APPROVED",
+      "approver": "Founder",
+      "note": "Fictional demo decision only",
+      "recorded": "2026-12-25T17:29:48+00:00"
+    }
+  },
+  "reviews": [
+    {
+      "verdict": "NEEDS_FIX",
+      "checks": {
+        "title": true,
+        "objective": true,
+        "sections": true,
+        "criteria": false
+      },
+      "artifact": "d31100fb4bb977f9",
+      "attempt": 1
+    },
+    {
+      "verdict": "PASS",
+      "checks": {
+        "title": true,
+        "objective": true,
+        "sections": true,
+        "criteria": true
+      },
+      "artifact": "136494f4fe9d6847",
+      "attempt": 2
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "deliverable-v1.md",
+      "version": "d31100fb4bb977f9"
+    },
+    {
+      "path": "deliverable-v2.md",
+      "version": "136494f4fe9d6847"
+    }
+  ],
+  "events": [
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "PLAN_PROPOSED",
+      "tasks": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5"
+      ]
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "GATE_REQUESTED",
+      "gate": "SCOPE"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "FOUNDER_DECISION",
+      "gate": "SCOPE",
+      "decision": "APPROVED",
+      "artifact": "plan-d7342e280a1f8d17",
+      "destination": "local pilot"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_STARTED",
+      "task": "T2",
+      "role": "web-software-lead"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "ASSIGNMENTS_RECORDED",
+      "tasks": [
+        "T3",
+        "T4"
+      ]
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_COMPLETED",
+      "task": "T2"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_STARTED",
+      "task": "T3",
+      "role": "web-frontend-fullstack-engineer"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_COMPLETED",
+      "task": "T3"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_STARTED",
+      "task": "T4",
+      "role": "web-qa-engineer"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "FUNCTIONAL_REVIEW",
+      "verdict": "NEEDS_FIX",
+      "checks": {
+        "title": true,
+        "objective": true,
+        "sections": true,
+        "criteria": false
+      },
+      "artifact": "d31100fb4bb977f9",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "REWORK_REQUESTED",
+      "attempt": 1
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_STARTED",
+      "task": "T3",
+      "role": "web-frontend-fullstack-engineer"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_COMPLETED",
+      "task": "T3"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_STARTED",
+      "task": "T4",
+      "role": "web-qa-engineer"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "FUNCTIONAL_REVIEW",
+      "verdict": "PASS",
+      "checks": {
+        "title": true,
+        "objective": true,
+        "sections": true,
+        "criteria": true
+      },
+      "artifact": "136494f4fe9d6847",
+      "attempt": 2
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_COMPLETED",
+      "task": "T4"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "GATE_REQUESTED",
+      "gate": "HANDOFF"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "FOUNDER_DECISION",
+      "gate": "HANDOFF",
+      "decision": "APPROVED",
+      "artifact": "136494f4fe9d6847",
+      "destination": "local Founder handoff"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_STARTED",
+      "task": "T5",
+      "role": "central-ai-ceo"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "TASK_COMPLETED",
+      "task": "T5"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "kind": "HANDOFF_PREPARED"
+    }
+  ],
+  "notifications": [
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "reason": "SCOPE",
+      "state": "AWAITING_OWNER_APPROVAL"
+    },
+    {
+      "at": "2026-12-25T17:29:48+00:00",
+      "reason": "HANDOFF",
+      "state": "AWAITING_OWNER_APPROVAL"
+    }
+  ],
+  "assignments": [
+    {
+      "task": "T3",
+      "role": "web-frontend-fullstack-engineer",
+      "assigned_by": "division lead",
+      "state": "PROPOSED"
+    },
+    {
+      "task": "T4",
+      "role": "web-qa-engineer",
+      "assigned_by": "division lead",
+      "state": "PROPOSED"
+    }
+  ],
+  "handoffs": [
+    {
+      "from": "central-ai-ceo",
+      "to": "web-software-lead",
+      "task": "T2",
+      "artifact": "plan-d7342e280a1f8d17",
+      "at": "2026-12-25T17:29:48+00:00"
+    },
+    {
+      "from": "web-software-lead",
+      "to": "web-frontend-fullstack-engineer",
+      "task": "T3",
+      "artifact": "plan-d7342e280a1f8d17",
+      "at": "2026-12-25T17:29:48+00:00"
+    },
+    {
+      "from": "web-frontend-fullstack-engineer",
+      "to": "web-qa-engineer",
+      "task": "T4",
+      "artifact": "d31100fb4bb977f9",
+      "at": "2026-12-25T17:29:48+00:00"
+    },
+    {
+      "from": "web-software-lead",
+      "to": "web-frontend-fullstack-engineer",
+      "task": "T3",
+      "artifact": "plan-d7342e280a1f8d17",
+      "at": "2026-12-25T17:29:48+00:00"
+    },
+    {
+      "from": "web-frontend-fullstack-engineer",
+      "to": "web-qa-engineer",
+      "task": "T4",
+      "artifact": "136494f4fe9d6847",
+      "at": "2026-12-25T17:29:48+00:00"
+    },
+    {
+      "from": "web-qa-engineer",
+      "to": "central-ai-ceo",
+      "task": "T5",
+      "artifact": "136494f4fe9d6847",
+      "at": "2026-12-25T17:29:48+00:00"
+    }
+  ],
+  "handoff": {
+    "artifact": "136494f4fe9d6847",
+    "next_owner": "Founder",
+    "execution": "NOT_EXECUTED",
+    "limitations": "Local simulation only"
+  },
+  "execution": "NOT_EXECUTED"
+}

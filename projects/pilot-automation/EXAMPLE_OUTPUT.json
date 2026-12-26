@@ -1,0 +1,67 @@
+{
+  "complete": {
+    "state": "AWAITING_OWNER_APPROVAL",
+    "intake": {
+      "requestId": "DEMO-001",
+      "title": "Prepare internal project update",
+      "objective": "Draft a fictional status summary for review.",
+      "state": "PROPOSED"
+    },
+    "handoff": {
+      "requestId": "DEMO-001",
+      "proposedOwner": "Operations Manager role",
+      "task": "Prepare internal project update",
+      "state": "PROPOSED"
+    },
+    "approval": {
+      "requestId": "DEMO-001",
+      "action": "Send the fictional project update",
+      "artifactVersion": "sample-update-v1",
+      "destination": "Fictional recipient, no address",
+      "approver": "Founder / Human CEO",
+      "status": "PENDING",
+      "execution": "NOT_EXECUTED"
+    }
+  },
+  "incomplete": {
+    "state": "NEEDS_CLARIFICATION",
+    "missingFields": [
+      "objective"
+    ],
+    "intake": null,
+    "handoff": null,
+    "approval": null
+  },
+  "duplicate": {
+    "state": "BLOCKED",
+    "reason": "DUPLICATE_REQUEST_ID",
+    "requestId": "DEMO-001",
+    "intake": null,
+    "handoff": null,
+    "approval": null
+  },
+  "denied": {
+    "state": "BLOCKED",
+    "intake": {
+      "requestId": "DEMO-001",
+      "title": "Prepare internal project update",
+      "objective": "Draft a fictional status summary for review.",
+      "state": "PROPOSED"
+    },
+    "handoff": {
+      "requestId": "DEMO-001",
+      "proposedOwner": "Operations Manager role",
+      "task": "Prepare internal project update",
+      "state": "PROPOSED"
+    },
+    "approval": {
+      "requestId": "DEMO-001",
+      "action": "Send the fictional project update",
+      "artifactVersion": "sample-update-v1",
+      "destination": "Fictional recipient, no address",
+      "approver": "Founder / Human CEO",
+      "status": "DENIED",
+      "execution": "NOT_EXECUTED"
+    }
+  }
+}

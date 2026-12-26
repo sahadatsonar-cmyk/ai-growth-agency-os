@@ -1,0 +1,17 @@
+{
+  "request_id": "FICTIONAL-M11-002",
+  "fictional": true,
+  "title": "Example service page brief",
+  "objective": "Draft a fictional local service page brief for Founder review.",
+  "division": "web-software",
+  "deliverable_sections": [
+    {"title": "Introduction", "content": "Introduce the fictional service."},
+    {"title": "Services", "content": "Describe the example service categories."},
+    {"title": "Founder review", "content": "Request review of the local brief."}
+  ],
+  "acceptance_criteria": [
+    "Include the project objective",
+    "List the proposed page sections",
+    "Identify the Founder review step"
+  ]
+}
